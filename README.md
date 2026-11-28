@@ -49,7 +49,6 @@ For questions, ideas, or collaboration: **[contact-me@phaseworld.top](mailto:con
 <div align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=phaseworld-creator&show_icons=true&rank_icon=github&include_all_commits=true&theme=jolly&hide_border=true" alt="GitHub stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=phaseworld-creator&layout=compact&theme=jolly&hide_border=true" alt="Most used languages" />
-  <img height="170" src="https://gh-trophy.cdnsoft.net/?username=phaseworld-creator&theme=aura" alt="Github Trophy" />
 </div>
 
 ---
