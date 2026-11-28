@@ -22,7 +22,6 @@ I build things, explore new technologies, and turn ideas into projects.
 
 I'm **Phaseworld**, a developer interested in building software and experimenting with technology.
 
-- 🏢 Creating and developing **Purpurite Studio**
 - 💡 Enjoy exploring ideas and learning new tools
 - 🧰 Interested in web development, programming, and automation
 - 🌍 Based in France
