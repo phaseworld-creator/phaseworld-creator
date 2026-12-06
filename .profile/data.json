@@ -1,5 +1,5 @@
 {
- "key": "cd448f1c",
+ "key": "ccfb98fb",
  "stars": 1,
  "contributions": 4489,
  "repos": 20,
@@ -31,43 +31,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 7,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 252,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 193,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 193,
@@ -139,8 +102,21 @@
    {
     "c": 11,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
