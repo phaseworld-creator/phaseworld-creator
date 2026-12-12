@@ -1,8 +1,8 @@
 {
- "key": "9c7ccffd",
+ "key": "c26ed895",
  "stars": 1,
- "contributions": 4566,
- "repos": 20,
+ "contributions": 4598,
+ "repos": 21,
  "followers": 2,
  "languages": [
   [
@@ -137,14 +137,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 32,
     "day": 12,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 10
  },
  "pins": [],
@@ -155,6 +155,15 @@
    "text": "i randome working python selfbot",
    "fork": false,
    "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Niko",
+   "url": "https://github.com/phaseworld-creator/Niko",
+   "text": "Niko is a easy to use ai chatbot for discord that includes many different features and commands as well as a modular cog system and regular updates.",
+   "fork": true,
+   "stars": 0,
    "language": "Python",
    "topics": []
   },
