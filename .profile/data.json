@@ -1,5 +1,5 @@
 {
- "key": "de0a523a",
+ "key": "ddc15c19",
  "stars": 1,
  "contributions": 4692,
  "repos": 21,
@@ -129,9 +129,13 @@
    {
     "c": 5,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
